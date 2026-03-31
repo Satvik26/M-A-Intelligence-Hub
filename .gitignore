@@ -1,0 +1,59 @@
+# 🛡️ DEEPTREE M&A SYSTEM EXCLUSIONS 🏙️🚀⚓️
+
+# 🏮 THE RED ZONE (API KEYS & SECRETS)
+.env
+.env.local
+.env.*.local
+*.pem
+
+# 🛰️ THE BACKEND HUB (Python/LangGraph)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.venv
+venv/
+ENV/
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 🕸️ THE FRONTEND HUB (Node.js/Next.js)
+node_modules/
+.next/
+out/
+build/
+.vercel
+package-lock.json.backup
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 📉 THE INFRA HUB (Docker & DBs)
+postgres_data/
+redis_data/
+langfuse_db_data/
+prometheus_data/
+grafana_data/
+
+# 🖥️ THE SYSTEM HUB (OS-Specific)
+.DS_Store
+Thumbs.db
+
+# 🏮 THE DEMO HUB (KEEP THE IMAGES!)
+# No exclusion for ./demo/ as it's our visual portfolio.

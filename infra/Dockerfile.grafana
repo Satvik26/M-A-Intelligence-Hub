@@ -1,0 +1,9 @@
+FROM grafana/grafana:latest
+
+# 🛡️ BAKING THE DATASOURCES INTO THE IMAGE
+# This removes the need for flaky volume mounts on macOS
+USER root
+COPY grafana_datasource.yml /etc/grafana/provisioning/datasources/datasource.yaml
+RUN chmod 644 /etc/grafana/provisioning/datasources/datasource.yaml
+
+USER grafana

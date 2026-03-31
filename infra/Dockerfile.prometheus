@@ -1,0 +1,13 @@
+FROM prom/prometheus:latest
+
+# 🛡️ BAKING THE CONFIG INTO THE IMAGE
+# This removes the need for flaky volume mounts on macOS
+COPY prometheus.yml /etc/prometheus/prometheus.yml
+
+USER root
+RUN chmod 644 /etc/prometheus/prometheus.yml
+
+USER nobody
+ENTRYPOINT [ "/bin/prometheus" ]
+CMD [ "--config.file=/etc/prometheus/prometheus.yml", \
+      "--storage.tsdb.path=/prometheus" ]

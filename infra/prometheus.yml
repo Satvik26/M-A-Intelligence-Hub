@@ -1,0 +1,16 @@
+global:
+  scrape_interval: 5s 
+  evaluation_interval: 5s
+
+scrape_configs:
+  # 🤖 THE AI API AGENT SCRAPER
+  - job_name: 'deeptree_agent_api'
+    static_configs:
+      - targets: ['ma_agent_api:8000']
+    metrics_path: '/metrics/'
+
+  # ⚡ THE REDIS BRAIN SCRAPER (Through the Exporter)
+  - job_name: 'ma_agent_redis'
+    static_configs:
+      - targets: ['redis-exporter:9121'] # 🛡️ REDIRECTED TO THE INTERPRETER 🛡️
+    metrics_path: '/metrics'
