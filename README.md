@@ -45,12 +45,30 @@ We utilize a state-managed orchestration graph to ensure high-precision data flo
 
 ---
 
-## 🏙️ Visual Platform (Demo Breakdown)
-![Command Center Dashboard](./demo/00.png)
-> *The Pro-Terminal Command Deck: Supporting multi-line M&A Investment Thesis queries with auto-expanding textarea logic.*
+## 🏙️ Visual Case Study (The Intelligence UI)
+### 1. The Institutional Command Deck
+![Main Search Dashboard](./demo/00.png)
+> *Auto-expanding M&A Textarea: Supporting multi-line complex investment theses with zero-overlap action tray.*
 
-![Multi-Agent Audit Result](./demo/05.png)
-> *Deep-Drill Financial Audit: Swarm correctly identifying FY2026 revenue with 2026 Temporal Alignment.*
+### 2. Multi-Unit Intelligence Routing
+![Intelligence Units](./demo/01.png)
+> *Switching between Origination, Valuation, Market, and Diligence swarms.*
+
+### 3. Competetive Clustring & Signals
+![Market Map](./demo/02.png)
+> *Parallel global signal sourcing and competitive moat identification.*
+
+### 4. Deep Financial Reasoning
+![Valuation Hub](./demo/03.png)
+> *High-precision audits of EBITDA, Revenue, and Growth-Adjusted Multiples for FY2026 targets.*
+
+### 5. Institutional Audit & Verification
+![Diligence Audit](./demo/04.png)
+> *The Skeptic Judge's verdict: Final hallucination-risk scoring and verification logic.*
+
+### 6. The Final Dossier
+![Final Result](./demo/05.png)
+> *The end-to-end institutional verdict on high-growth AI infrastructure targets.*
 
 ---
 
